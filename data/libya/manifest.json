@@ -1,0 +1,62 @@
+{
+ "country": "libya",
+ "version": 1,
+ "layers": [
+  {
+   "id": "power",
+   "name": "خطوط الكهرباء",
+   "kind": "line",
+   "file": "power.json",
+   "count": 2355,
+   "kb": 200
+  },
+  {
+   "id": "oil_pipes",
+   "name": "أنابيب النفط",
+   "kind": "line",
+   "file": "oil_pipes.json",
+   "count": 274,
+   "kb": 18
+  },
+  {
+   "id": "gas_pipes",
+   "name": "أنابيب الغاز",
+   "kind": "line",
+   "file": "gas_pipes.json",
+   "count": 8,
+   "kb": 2
+  },
+  {
+   "id": "wells",
+   "name": "آبار النفط",
+   "kind": "point",
+   "file": "wells.json",
+   "count": 912,
+   "kb": 27
+  },
+  {
+   "id": "oil_fields",
+   "name": "الحقول والمواقع النفطية",
+   "kind": "point",
+   "file": "oil_fields.json",
+   "count": 125,
+   "kb": 4
+  },
+  {
+   "id": "pumps",
+   "name": "محطات الضخ",
+   "kind": "point",
+   "file": "pumps.json",
+   "count": 7,
+   "kb": 0
+  },
+  {
+   "id": "substations",
+   "name": "محطات الكهرباء الفرعية",
+   "kind": "point",
+   "file": "substations.json",
+   "count": 20,
+   "kb": 0
+  }
+ ]
+}
